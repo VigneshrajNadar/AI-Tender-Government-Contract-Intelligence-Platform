@@ -1,11 +1,5 @@
 # AI Tender & Government Contract Intelligence Platform
 
-**Complete Project Architecture, Technical Documentation & RAG Integration**  
-*Mini Project — Semester V | Department of Information Technology*  
-*SIES Graduate School of Technology (Autonomous), Nerul, Navi Mumbai*  
-*Version 2.0 — RAG Enhanced*
-
----
 
 ## 1. Project Overview & Objectives
 The AI Tender & Government Contract Intelligence Platform is a full-stack web application that automates the entire lifecycle of government procurement participation for businesses and MSMEs in India. It aggregates live tenders from GeM, CPPP, and state portals, applies AI to analyze eligibility, risks, and competition, and generates complete bid proposals — reducing tender processing time from days to minutes. Version 2.0 adds a complete RAG (Retrieval-Augmented Generation) layer across 13 AI features.
