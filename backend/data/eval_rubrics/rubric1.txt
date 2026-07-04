@@ -1,0 +1,14 @@
+Standard IT Project Technical Evaluation Rubric (QCBS System):
+Maximum Score: 100 Marks. Minimum Qualifying: 70 Marks.
+1. Past Experience (30 Marks):
+   - 3+ similar projects in Govt (30 marks)
+   - 2 similar projects (20 marks)
+   - 1 similar project (10 marks)
+2. Financial Strength (20 Marks):
+   - Turnover > 50 Cr (20 marks)
+   - Turnover 25-50 Cr (15 marks)
+3. Proposed Methodology (30 Marks):
+   - Detailed project plan, risk mitigation, and resource allocation mapping.
+4. Key Personnel (20 Marks):
+   - Project Manager with PMP and 10+ years experience (10 marks)
+   - Lead Architect with 8+ years experience (10 marks)

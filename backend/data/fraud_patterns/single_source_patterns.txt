@@ -1,0 +1,4 @@
+Fraud Pattern: Tailored Specifications (Single Source Bias)
+Indicator: Tender specifications require a highly specific, proprietary technology, dimension, or certification that only one brand/company possesses, despite generic alternatives being available.
+Example: Specifying "must use ABC brand processor model X99" instead of "must have minimum 8-core processor".
+Action: Flag as high risk for rigged bidding.

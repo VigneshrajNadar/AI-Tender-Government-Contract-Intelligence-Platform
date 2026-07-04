@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- Security: Prevent iframe embedding (defense-in-depth) -->
+  <!-- <meta http-equiv="Content-Security-Policy" content="frame-ancestors 'default-src';">
+  <meta http-equiv="X-Frame-Options" content="DENY"> -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Page Description -->
+  <meta name="description"
+    content="The Central Vigilance Commission (CVC) is the apex Indian governmental body created in 1964 to address governmental corruption. It advises and guides Central Government agencies in the field of vigilance.">
+  <!-- Keywords -->
+  <meta name="keywords"
+    content="Central Vigilance Commission, CVC, Government of India, Vigilance, Anti-Corruption, Integrity, Transparency, Public Accountability">
+  <!-- Author -->
+  <meta name="author" content="Central Vigilance Commission">
+  <meta name="creator" content="Created by Vineet Gulia">
+  <!-- Created by Vineet Gulia -->
+  <title>CVC</title>
+  <script type="module" crossorigin src="/assets/index-O0EnZnaZ.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BBs0gouX.css">
+</head>
+
+<body>
+  <div id="root"></div>
+</body>
+
+</html>

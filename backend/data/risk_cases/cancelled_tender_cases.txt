@@ -1,0 +1,5 @@
+Case Study: Arbitrary Tender Cancellation (2024)
+Context: A vendor spent ₹10 Lakhs preparing a detailed feasibility report and bid for a smart city project.
+Risk Realized: The contract stated "The Authority reserves the right to cancel the tender at any stage without assigning any reason."
+Outcome: Tender was cancelled post-technical evaluation due to a change in government. Vendor lost bidding costs.
+Lesson: Standard risk in govt tenders, but higher in pre-election periods.

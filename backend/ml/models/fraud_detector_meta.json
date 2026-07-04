@@ -1,0 +1,37 @@
+{
+  "model_name": "fraud_detector",
+  "algorithm": "Isolation Forest",
+  "anomalies_detected": 13,
+  "normal_records": 70,
+  "anomaly_percentage": 15.66,
+  "contamination": 0.15,
+  "n_estimators": 200,
+  "training_samples": 83,
+  "features_used": [
+    "log_bid",
+    "competition_count",
+    "won",
+    "log_turnover",
+    "company_experience",
+    "corrigendum_count",
+    "bid_deviation",
+    "turnover_bid_ratio",
+    "bid_vs_cat_mean"
+  ],
+  "feature_importances": {
+    "log_turnover": 0.2245,
+    "turnover_bid_ratio": 0.1529,
+    "competition_count": 0.1276,
+    "log_bid": 0.1218,
+    "bid_vs_cat_mean": 0.1024,
+    "won": 0.099,
+    "bid_deviation": 0.0965,
+    "company_experience": 0.0755,
+    "corrigendum_count": 0.0
+  },
+  "avg_anomaly_score": -0.0384,
+  "avg_normal_score": 0.0771,
+  "training_duration_sec": 0.3,
+  "model_path": "/Users/vigneshrajnadar/Downloads/AI Tender & Government Contract Intelligence Platform/backend/ml/models/fraud_detector.pkl",
+  "saved_at": "2026-07-02T18:45:26.248153"
+}

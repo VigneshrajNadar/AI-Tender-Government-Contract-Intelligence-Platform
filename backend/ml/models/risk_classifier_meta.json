@@ -1,0 +1,60 @@
+{
+  "model_name": "risk_classifier",
+  "algorithm": "XGBoost Multi-class Classifier",
+  "accuracy": 0.6667,
+  "f1_score": 0.6667,
+  "precision": 0.6667,
+  "recall": 0.6667,
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      4
+    ]
+  ],
+  "risk_classes": [
+    "low",
+    "medium",
+    "high",
+    "critical"
+  ],
+  "training_samples": 21,
+  "test_samples": 6,
+  "features_used": [
+    "log_budget",
+    "log_emd",
+    "emd_budget_ratio",
+    "experience_required",
+    "corrigendum_count",
+    "num_bidders",
+    "days_to_deadline",
+    "category_enc",
+    "state_enc",
+    "dept_enc"
+  ],
+  "feature_importances": {
+    "state_enc": 0.2082,
+    "log_budget": 0.1868,
+    "emd_budget_ratio": 0.1769,
+    "log_emd": 0.157,
+    "dept_enc": 0.1279,
+    "experience_required": 0.0743,
+    "category_enc": 0.0689,
+    "corrigendum_count": 0.0,
+    "num_bidders": 0.0,
+    "days_to_deadline": 0.0
+  },
+  "training_duration_sec": 0.14,
+  "model_path": "/Users/vigneshrajnadar/Downloads/AI Tender & Government Contract Intelligence Platform/backend/ml/models/risk_classifier.pkl",
+  "saved_at": "2026-07-02T18:45:25.904923"
+}

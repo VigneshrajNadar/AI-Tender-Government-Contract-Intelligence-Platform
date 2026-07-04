@@ -1,0 +1,10 @@
+[
+  {
+    "section": "Executive Summary",
+    "template": "We, [Company Name], are pleased to submit this proposal for [Tender Title]. With over [X] years of experience in delivering [Sector] solutions to government entities, including [Past Client 1] and [Past Client 2], we uniquely understand the requirements of [Department Name]. Our approach ensures 100% compliance with GFR 2017 and GeM SLA guidelines, delivering the project within [Timeline]."
+  },
+  {
+    "section": "Technical Methodology",
+    "template": "Our execution methodology follows a phased approach:\nPhase 1: Requirement Gathering & Site Survey (Weeks 1-2)\nPhase 2: Core Implementation & Procurement (Weeks 3-6)\nPhase 3: Testing & UAT (Weeks 7-8)\nPhase 4: Handover & Training (Weeks 9-10)\nWe mitigate the primary risk of [Risk Factor] by [Mitigation Strategy]."
+  }
+]

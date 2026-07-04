@@ -1,0 +1,5 @@
+Public Procurement (Preference to Make in India), Order 2017:
+Class-I Local Supplier: Supplier whose goods or services offered for procurement have local content equal to or more than 50%.
+Class-II Local Supplier: Supplier whose goods or services have local content more than 20% but less than 50%.
+Purchase Preference: Margin of purchase preference shall be 20%. If a Class-I local supplier falls within L1+20%, they get an opportunity to match the L1 price.
+Only Class-I and Class-II local suppliers are eligible to bid in procurements undertaken by procuring entities, except when Global Tender Enquiry is issued.

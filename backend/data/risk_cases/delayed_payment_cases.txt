@@ -1,0 +1,5 @@
+Case Study: Delayed Payment in Infrastructure Projects (2023)
+Context: A mid-sized contractor won a ₹150 Cr highway tender.
+Risk Realized: The contract clause stipulated payment within 90 days of invoice approval, but the approval process itself had no time limit.
+Outcome: Invoices were delayed by 6 months during the approval stage, leading to a severe cash flow crisis for the contractor, forcing them to take high-interest bridge loans.
+Lesson: Always check for clauses that define a strict timeline for BOTH invoice approval and the subsequent payment release.

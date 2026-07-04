@@ -1,0 +1,93 @@
+{
+  "model_name": "market_forecast_all",
+  "algorithm": "Linear Regression (ARIMA Fallback)",
+  "category": "All",
+  "training_samples": 3,
+  "mae": 0,
+  "rmse": 0,
+  "forecast_months": 12,
+  "forecasts": [
+    {
+      "period": "2026-08",
+      "month": "Aug 2026",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 7449.6
+    },
+    {
+      "period": "2026-09",
+      "month": "Sep 2026",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 9431.4
+    },
+    {
+      "period": "2026-10",
+      "month": "Oct 2026",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 11413.1
+    },
+    {
+      "period": "2026-11",
+      "month": "Nov 2026",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 13394.8
+    },
+    {
+      "period": "2026-12",
+      "month": "Dec 2026",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 15376.6
+    },
+    {
+      "period": "2027-01",
+      "month": "Jan 2027",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 17358.3
+    },
+    {
+      "period": "2027-02",
+      "month": "Feb 2027",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 19340.0
+    },
+    {
+      "period": "2027-03",
+      "month": "Mar 2027",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 21321.7
+    },
+    {
+      "period": "2027-04",
+      "month": "Apr 2027",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 23303.5
+    },
+    {
+      "period": "2027-05",
+      "month": "May 2027",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 25285.2
+    },
+    {
+      "period": "2027-06",
+      "month": "Jun 2027",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 27266.9
+    },
+    {
+      "period": "2027-07",
+      "month": "Jul 2027",
+      "predicted_tenders": 0,
+      "predicted_budget_cr": 29248.6
+    }
+  ],
+  "historical_summary": {
+    "avg_monthly_tenders": 4.3,
+    "avg_monthly_budget_cr": 3486.2,
+    "trend": "decreasing",
+    "max_month": "Jul 2026",
+    "min_month": "Jul 2026"
+  },
+  "training_duration_sec": 0.02,
+  "model_path": "/Users/vigneshrajnadar/Downloads/AI Tender & Government Contract Intelligence Platform/backend/ml/models/market_prophet_all.pkl",
+  "saved_at": "2026-07-02T18:45:26.879128"
+}

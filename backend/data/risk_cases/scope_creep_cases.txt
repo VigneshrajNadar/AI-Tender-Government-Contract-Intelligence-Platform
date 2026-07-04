@@ -1,0 +1,5 @@
+Case Study: Scope Creep in IT Implementation (2022)
+Context: IT vendor won a ₹5 Cr tender for a municipal ERP system.
+Risk Realized: The tender stated "and any other modules deemed necessary by the commissioner during implementation."
+Outcome: The department demanded 5 additional custom modules not originally scoped, refusing sign-off until built. The project dragged on for 2 extra years at a loss.
+Lesson: Avoid contracts with open-ended "as required by authority" clauses for deliverables without a Change Request (CR) pricing mechanism.

@@ -1,0 +1,7 @@
+High Risk Contract Clauses in Indian Public Procurement:
+
+1. Liquidated Damages (LD) without Cap: "The contractor shall pay 1% of contract value per week of delay." (Missing a cap like "Subject to a maximum of 10%").
+2. Unilateral Termination: "The buyer may terminate this contract at any time for convenience with 7 days notice." (Leaves seller with stranded inventory).
+3. Payment Subject to Fund Availability: "Payment will be released upon receipt of grants from the Central Government." (High risk of infinite delay).
+4. Unlimited Liability: Contracts that do not cap the vendor's liability to the contract value (exposing them to unlimited indirect damages).
+5. Open-ended Scope: "Vendor shall provide any additional support as deemed necessary by the officer in charge at no extra cost."

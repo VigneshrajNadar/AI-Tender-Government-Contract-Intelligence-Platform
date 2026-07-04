@@ -1,0 +1,6 @@
+General Financial Rules 2017 (GFR 2017):
+Rule 144: Fundamental principles of public buying. The authority delegated to the procuring entity must ensure efficiency, economy, and transparency.
+Rule 149: Government e-Marketplace (GeM). DGS&D or any other agency authorized by the Government will host an online GeM for common use Goods and Services. Procurements up to Rs. 25,000 through any available supplier on GeM, meeting the requisite quality, specification and delivery period. Procurements above Rs. 25,000 and up to Rs. 5 Lakhs through the GeM Seller having lowest price amongst the available sellers.
+Rule 161: Advertised Tender Enquiry. Should be used for procurement of goods of estimated value of Rs. 25 lakhs and above.
+Rule 170: Earnest Money Deposit (EMD). To safeguard against a bidder's withdrawing or altering its bid during the bid validity period, EMD is obtained, generally between two to five per cent of the estimated value of the goods. Micro and Small Enterprises (MSEs) are exempt from EMD.
+Rule 171: Performance Security. Obtained from the successful bidder awarded the contract, usually five to ten per cent of the contract value.

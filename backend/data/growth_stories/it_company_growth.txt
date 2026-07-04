@@ -1,0 +1,6 @@
+Success Story: TechCorp Solutions (IT Services)
+Starting State: ₹2 Cr turnover, bidding only on local municipal tenders.
+Strategy:
+1. Focused on acquiring CMMI Level 3 certification, which was a barrier to entry for larger state-level tenders.
+2. Partnered with a larger hardware vendor to form a consortium, combining their software expertise with the partner's financial turnover to meet ₹50 Cr eligibility criteria.
+Outcome: Won a ₹15 Cr state e-governance project within 18 months, boosting their standalone turnover to ₹10 Cr.

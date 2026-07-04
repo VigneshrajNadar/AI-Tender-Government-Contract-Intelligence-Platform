@@ -1,0 +1,37 @@
+{
+  "model_name": "bid_optimizer",
+  "algorithm": "XGBoost Regressor",
+  "mae": 1003.7113,
+  "rmse": 1505.396,
+  "r2_score": 0.1435,
+  "mape_pct": 44.61,
+  "training_samples": 10,
+  "test_samples": 3,
+  "features_used": [
+    "log_budget",
+    "num_bidders",
+    "experience_required",
+    "log_emd",
+    "category_enc",
+    "state_enc",
+    "budget_per_bidder"
+  ],
+  "feature_importances": {
+    "log_budget": 0.2912,
+    "budget_per_bidder": 0.2857,
+    "experience_required": 0.1605,
+    "category_enc": 0.1379,
+    "log_emd": 0.1119,
+    "state_enc": 0.0127,
+    "num_bidders": 0.0
+  },
+  "training_duration_sec": 0.14,
+  "prediction_stats": {
+    "mean_actual": 1722.21,
+    "mean_predicted": 718.5,
+    "std_actual": 1626.66,
+    "std_predicted": 505.14
+  },
+  "model_path": "/Users/vigneshrajnadar/Downloads/AI Tender & Government Contract Intelligence Platform/backend/ml/models/bid_optimizer.pkl",
+  "saved_at": "2026-07-02T18:45:26.414344"
+}

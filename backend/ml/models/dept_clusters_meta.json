@@ -1,0 +1,22 @@
+{
+  "model_name": "dept_clusters",
+  "algorithm": "K-Means Clustering",
+  "n_clusters": 3,
+  "silhouette_score": 0.4826,
+  "training_samples": 9,
+  "features_used": [
+    "tender_count",
+    "log_avg_budget",
+    "log_total_budget",
+    "avg_experience",
+    "log_avg_emd"
+  ],
+  "cluster_distribution": {
+    "Medium-Value Procurer": 8,
+    "High-Value Procurer": 1
+  },
+  "department_count": 9,
+  "training_duration_sec": 0.02,
+  "model_path": "/Users/vigneshrajnadar/Downloads/AI Tender & Government Contract Intelligence Platform/backend/ml/models/dept_clusters.pkl",
+  "saved_at": "2026-07-02T18:45:26.853698"
+}

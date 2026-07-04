@@ -1,0 +1,11 @@
+[Winning Proposal: State IT Infrastructure Upgrade]
+Executive Summary:
+We propose a robust, scalable cloud infrastructure using Tier-3 data centers within India, fully compliant with MeitY guidelines. 
+Technical Approach:
+1. Deploy highly available Kubernetes clusters across multiple zones.
+2. Implement Zero Trust Network Access (ZTNA) for all government personnel.
+3. 24/7 localized SOC (Security Operations Center).
+Financials:
+Capital Expenditure: Rs 4.5 Cr
+Operational Expenditure (3 Years): Rs 1.5 Cr
+Total Bid: Rs 6.0 Cr

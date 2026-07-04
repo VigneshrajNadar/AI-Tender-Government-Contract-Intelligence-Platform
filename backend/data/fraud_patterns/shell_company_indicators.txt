@@ -1,0 +1,4 @@
+Fraud Pattern: Cartel Bidding / Shell Companies
+Indicator: Multiple bids submitted from the same IP address, or bids where the company directors are closely related.
+Indicator 2: Three bidders participate (minimum required), but two bids are intentionally non-compliant (missing EMD or documents) to ensure the pre-decided third bidder wins.
+Action: Flag if competition history shows the same 3 companies always bidding together with 1 consistent winner.

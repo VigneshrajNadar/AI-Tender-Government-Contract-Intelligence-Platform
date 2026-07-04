@@ -1,0 +1,5 @@
+GeM Procurement Guidelines:
+Direct Purchase: Allowed for amounts less than ₹25,000.
+L1 Purchase: Allowed for amounts between ₹25,000 and ₹5,00,000 from among at least 3 available sellers.
+Bidding/Reverse Auction: Mandatory for purchases above ₹5,00,000.
+Incidents and Penalties: Sellers who fail to deliver on time face incident creation on GeM, leading to warnings, suspensions, or blacklisting depending on severity.

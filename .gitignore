@@ -1,0 +1,7 @@
+.env
+*.log
+tender_platform.db
+__pycache__/
+node_modules/
+dist/
+

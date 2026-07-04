@@ -1,0 +1,26 @@
+{
+  "model_name": "dept_classifier",
+  "algorithm": "Decision Tree Classifier",
+  "training_samples": 9,
+  "features_used": [
+    "tender_count",
+    "log_avg_budget",
+    "log_total_budget",
+    "avg_experience",
+    "log_avg_emd",
+    "cat_enc"
+  ],
+  "accuracy": 1.0,
+  "f1_score": 1.0,
+  "feature_importances": {
+    "log_avg_emd": 0.6667,
+    "avg_experience": 0.3333,
+    "tender_count": 0.0,
+    "log_avg_budget": 0.0,
+    "log_total_budget": 0.0,
+    "cat_enc": 0.0
+  },
+  "training_duration_sec": 0.02,
+  "model_path": "/Users/vigneshrajnadar/Downloads/AI Tender & Government Contract Intelligence Platform/backend/ml/models/dept_classifier.pkl",
+  "saved_at": "2026-07-02T18:45:26.854803"
+}

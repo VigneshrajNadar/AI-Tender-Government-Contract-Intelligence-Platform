@@ -1,0 +1,23 @@
+{
+  "model_name": "competitor_clusters",
+  "algorithm": "K-Means Clustering",
+  "n_clusters": 5,
+  "silhouette_score": 0.1735,
+  "training_samples": 20,
+  "features_used": [
+    "win_rate",
+    "log_avg_bid",
+    "total_bids",
+    "avg_competition",
+    "log_turnover",
+    "avg_experience"
+  ],
+  "cluster_distribution": {
+    "Active Bidder": 10,
+    "Cover Bidder (Suspicious)": 8,
+    "Strong Competitor": 2
+  },
+  "training_duration_sec": 0.25,
+  "model_path": "/Users/vigneshrajnadar/Downloads/AI Tender & Government Contract Intelligence Platform/backend/ml/models/competitor_clusters.pkl",
+  "saved_at": "2026-07-02T18:45:26.810245"
+}
