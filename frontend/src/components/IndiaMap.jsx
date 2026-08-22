@@ -38,7 +38,7 @@ export default function IndiaMap({ height = 480 }) {
         const map = {};
         // Match state names carefully. e.g. "Jammu & Kashmir"vs "Jammu and Kashmir"
         (r.data?.states || []).forEach((s) => { 
-          const cleanName = s.state.replace('&', 'and');
+          const cleanName = s.state.replace(/&/g, 'and');
           map[cleanName] = s;
           map[s.state] = s;
         });
